@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="assets/fur.webp" as="image"><title>Ram Bhardwaj — Machine Learning & AI</title>
+<meta name="theme-color" content="#060607"><link rel="stylesheet" href="style.css?v=14">
+<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/pip.svg"><meta name="description" content="Ram Bhardwaj’s machine learning projects, from CPU inference with TurboServe to intent classification with OrderDesk."><meta property="og:title" content="Ram Bhardwaj — ML engineering on RB.TV"><meta property="og:description" content="Step through an inference scheduler, replay a support request and explore the experiments behind both projects."><meta property="og:type" content="website"><meta property="og:image" content="https://rb-tv-portfolio.vercel.app/assets/share.png"><link rel="canonical" href="https://rb-tv-portfolio.vercel.app/"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="studio.css?v=14"></head><body>
+<canvas id="field" aria-hidden="true"></canvas>
+<div id="stage" aria-hidden="true"></div><div id="caption"></div>
+<header><a class="brand" href="#home"><svg viewBox="0 0 34 26" width="35" fill="currentColor"><path d="M6 0h4v4H6zm18 0h4v4h-4zM10 4h14v4h5v4h5v10h-4v-5h-2v6H6v-6H4v5H0V12h5V8h5z"/><path fill="black" d="M9 12h5v6H9zm11 0h5v6h-5z"/></svg>RB<span>.TV</span></a>
+<nav id="navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#desk">Skills</a><a href="#notes">Notes</a><a href="#contact">Contact</a><a target="_blank" rel="noopener" href="https://github.com/adrenox20">GitHub ↗</a></nav>
+<div class="tools"><button id="sound" aria-pressed="false"><b>▂▅▇▃</b> Sound off</button><a class="primary" href="resume.pdf" target="_blank">Résumé ↗</a><button id="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false">☰</button></div><div id="track"></div></header>
+<main>
+<section id="home">
+<div class="pin">
+<div class="set">
+<div class="tv">
+<div class="bezel"><div class="glass">
+<canvas id="face" aria-label="Pip, a red fuzzy creature with eyes that follow your pointer"></canvas>
+<div class="hud"><span>▶ PLAY</span><span id="ch" aria-live="polite">CH 01</span></div>
+<span id="timer">SP 00:00:00</span>
+</div></div>
+<div class="console"><strong>RB <em>VISION</em></strong><div class="vents"></div><button id="prevChannel" aria-label="Previous channel">−</button><button id="channel" aria-label="Next channel">+</button><i></i></div>
+</div>
+<div class="deck"><span>● &nbsp; S01　 ▸　 01</span><div></div><button aria-label="Rewind channel" id="rew">◀◀</button><button aria-label="Return to Pip" id="reset">■</button><button aria-label="Forward channel" id="fwd">▶▶</button></div>
+</div>
+<div class="identity"><h1>Ram <span>Bhardwaj</span></h1><p>I build and test machine learning systems.</p></div>
+<a id="tune" href="#work">Scroll to explore <span>↓</span></a>
+<div class="story"><div class="tag">From prompt to prediction</div><p>What happens after<br>you hit <em>enter?</em></p></div>
+</div></section>
+<section id="work"><div class="library"><div class="tag">Season 01　 /　 Selected projects</div><h2>Pick a <em>channel.</em></h2>
+<div class="tapes">
+<a href="#turbo"><span>CH 02　/　INFERENCE</span><canvas id="tape1" aria-hidden="true"></canvas><strong>TurboServe</strong><small>Schedule the next token　↘</small></a>
+<a href="#order"><span>CH 03　/　SUPPORT AI</span><canvas id="tape2" aria-hidden="true"></canvas><strong>OrderDesk</strong><small>Route a support request　↘</small></a>
+</div></div></section>
+<section id="turbo" data-label="Batch streams"><article><div class="mono tag">01 / Inference systems</div><h2>TurboServe</h2><p>I built a CPU inference server that admits new prompts while other requests are still generating.</p><div class="stats"><div>3,600 / 3,600<span>Outputs matched</span></div><div>4<span>Strategies</span></div><div>9<span>Repetitions</span></div></div><small>Every output matched independent greedy decoding. Continuous batching led on median throughput under both arrival patterns, though the confidence intervals overlapped.</small><div class="links"><button class="primary" data-open="batch">Run simulation</button><a target="_blank" rel="noopener" href="https://turboserve-site.vercel.app/playground/">Demo ↗</a><a target="_blank" rel="noopener" href="https://turboserve-site.vercel.app/">Results ↗</a><a target="_blank" rel="noopener" href="https://github.com/adrenox20/TurboServe">Source ↗</a></div></article></section>
+<section id="order" data-label="Intent branches"><article><div class="mono tag">02 / Conversational AI</div><h2>OrderDesk</h2><p>I fine-tuned Qwen2.5-3B to recognize support requests. The app checks order records and asks for confirmation before starting a return.</p><div class="rates"><div>Rules only<i style="--rate:64.4%"></i>64.4%</div><div>Rules + v6<i style="--rate:78%"></i>78.0%</div></div><small>First-turn pass rates on the same 500 messages. Replaying saved v6 predictions fixed 93 misses and introduced 25 regressions.</small><div class="links"><button class="primary" data-open="routes">Replay cases</button><a target="_blank" rel="noopener" href="https://orderdesk-adrenox20.vercel.app/">Live demo ↗</a><a target="_blank" rel="noopener" href="https://orderdesk-adrenox20.vercel.app/#comparison">Compare ↗</a><a target="_blank" rel="noopener" href="https://github.com/adrenox20/OrderDesk">Source ↗</a></div></article></section>
+<section id="about" data-label="Eclipse"><article><div class="mono tag">03 / Class of 2028</div><h2>Behind the<br><em>screen.</em></h2><p>I’m Ram, a B.Tech student in Computer Science and AI at Newton School of Technology, Rishihood University.</p><small>2024–2028 · Sonipat, India</small><p>I like finding the point where a model stops helping. That’s led me from CPU scheduling to fine-tuning and, lately, to how agents decide when to ask for help.</p><small>Outside engineering, I’ve worked on partnerships for Damru and Neutron, reaching out to brands for student events.</small><div class="links"><a class="primary" href="mailto:ram.bhardwaj2024@nst.rishihood.edu.in">Email me ↗</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/ram-bhardwaj-281448327/">LinkedIn ↗</a></div></article><img class="eclipse" src="assets/eclipse.webp" alt="A silhouette against a red eclipse" width="1254" height="1254" loading="lazy"></section>
+<section id="desk" class="extra">
+<div class="tag">04　 /　 Tools I use</div>
+<h2>Control <em>panel.</em></h2>
+<div class="rack">
+<div id="keys" aria-label="Choose a tool"></div>
+<div class="monitor" aria-live="polite"><div class="tag" id="source"></div><h3 id="skill"></h3><p id="example"></p><a id="proof" target="_blank" rel="noopener">Inspect the work ↗</a></div>
+</div>
+</section>
+<section id="notes" class="extra">
+<div class="tag">05　 /　 Engineering notebook</div>
+<h2>Field <em>notes.</em></h2>
+<details><summary>Why I left chunked prefill off</summary>
+<p>Three requests had just started streaming when a fourth arrived with a 480-token prompt. Processing that prompt all at once could interrupt the others. Could I keep them moving by processing 64 tokens at a time?</p>
+<p>I first timed cache merging and row selection. Together they took just 0.45% of step time in a 16-request diagnostic. I left the cache layout alone and tested the scheduling change in ten pairs, alternating which version ran first.</p>
+<p>For existing requests, median p95 remaining completion rose from 3.76 s (95% interval 3.57–4.50) to 5.44 s (4.44–6.95). The median paired slowdown was 1.10 s (0.35–3.09). Each clock started when the new prompt arrived.</p>
+<p>The typical worst gap between tokens fell from 751 to 575 ms, but those intervals overlapped. The extra model calls came at a measurable cost. My next experiment would batch chunks across prompts.</p>
+<a target="_blank" rel="noopener" href="https://github.com/adrenox20/TurboServe/blob/main/site/data/experiments/chunked-prefill.json">Read the paired runs ↗</a></details>
+<details><summary>93 fixes, 25 regressions</summary>
+<p>I replayed the same 500 first messages twice through the web app. One run used the rules alone. The other added saved predictions from the v6 adapter. This tests the routing decision before a conversation develops.</p>
+<p>Passes rose from 322 to 390. Comparing individual messages exposed a trade-off. Requests for a human went from 35 to 110 correct out of 163. Tracking went from 59 to 42 out of 65.</p>
+<p>Handoff alone gained 75 passes, more than the net gain of 68. Across all other intents combined, the system lost seven. I’d test a tracking-specific safeguard on a fresh split before changing the router again.</p>
+<a target="_blank" rel="noopener" href="https://orderdesk-adrenox20.vercel.app/#comparison">Explore the comparison ↗</a></details>
+<details><summary>Where 50 clients hit the limit</summary>
+<p>I wanted to know whether a client disconnect would leave memory behind. I ran 50 client loops for three minutes against the real CPU model. Each request had a 16-token budget. Some clients disconnected deliberately. Others waited 100 ms before retrying a busy response.</p>
+<p>The server accepted 357 streams. Of those, 326 finished and 31 were cancelled. The clients counted 51,056 busy responses, exactly matching the server’s rejection counter. The sampled peaks were four active requests and 16 waiting.</p>
+<p>After the queue drained, active requests, queued requests, open streams and resident KV bytes all returned to zero. That answers the cleanup question. The rejection count also shows why I wouldn’t promise 50 simultaneous users a fast response.</p>
+<a target="_blank" rel="noopener" href="https://github.com/adrenox20/TurboServe/blob/main/site/data/experiments/http-stress.json">Open the load test ↗</a></details>
+</section>
+<section id="contact" class="extra">
+<div class="outro"><canvas id="bye" width="400" height="300" aria-hidden="true"></canvas><button id="power" aria-label="Turn TV off" aria-pressed="false">⏻</button></div>
+<h2>End of <em>transmission.</em></h2><p>Have something interesting to build?</p>
+<div class="links"><a class="primary" href="mailto:ram.bhardwaj2024@nst.rishihood.edu.in">Email me ↗</a><a href="https://www.linkedin.com/in/ram-bhardwaj-281448327/">LinkedIn ↗</a><a href="https://github.com/adrenox20">GitHub ↗</a><a href="https://huggingface.co/adrenox12">Hugging Face ↗</a><a href="resume.pdf" download="Ram-Bhardwaj.pdf">Résumé ↓</a></div>
+</section>
+</main><button id="buddy" aria-label="Play with Pip" hidden><canvas width="160" height="120" aria-hidden="true"></canvas></button>
+<dialog id="batch" aria-labelledby="batchTitle">
+<form method="dialog"><button>Close ×</button></form>
+<div class="tag">TurboServe / Simulation</div><h3 id="batchTitle">Inside the queue</h3>
+<p>Four prompts arrive together. Each step generates one token per running request. Compare two slots with a short and a long request.</p>
+<div class="switches"><button id="fixed">Fixed</button><button id="continuous">Continuous</button></div>
+<div id="queue"></div>
+<div id="jobs"></div>
+<p id="memory" aria-live="polite"></p>
+<div class="switches"><button id="advance">Next step →</button><button id="restart">Reset</button></div>
+<small>Illustrative decode steps. Cache counts show logical tokens including two prompt tokens per active request. Padding, prefill time and byte costs are excluded.</small>
+</dialog>
+<dialog id="routes" aria-labelledby="routeTitle">
+<form method="dialog"><button>Close ×</button></form>
+<div class="tag">OrderDesk / Replay</div><h3 id="routeTitle">Follow a request</h3>
+<div class="switches" id="cases"><button>Tracking</button><button>Handoff</button><button>Regression</button></div>
+<div id="trace" aria-live="polite"></div>
+<a href="https://orderdesk-adrenox20.vercel.app/" target="_blank" rel="noopener">Try the live assistant ↗</a>
+</dialog>
+
+<footer><a id="back" href="#home" aria-label="Back to the TV">↑　Back to TV</a><button id="pause">Ⅱ　Pause</button><button id="quick">Quick view　＋</button></footer>
+<dialog id="overview" aria-label="Quick view"><button onclick="overview.close()">Close ×</button><h2>Ram Bhardwaj</h2><p>Computer Science & AI · Class of 2028<br>Newton School of Technology, Rishihood University</p><hr><p><a target="_blank" rel="noopener" href="https://turboserve-site.vercel.app/playground/">TurboServe · Demo preview ↗</a> · Python, PyTorch, Transformers<br>CPU inference server with continuous batching, streaming and KV caching. 3,600 output parity checks passed.</p><p><a target="_blank" rel="noopener" href="https://orderdesk-adrenox20.vercel.app/">OrderDesk · Live demo ↗</a> · Qwen2.5, LoRA, SQL<br>Support assistant with database lookups. Saved model predictions improved first-turn passes by 13.6 percentage points over rules on 500 messages.</p><hr><p><a href="resume.pdf">Résumé</a>　<a target="_blank" rel="noopener" href="https://github.com/adrenox20">GitHub</a>　<a href="mailto:ram.bhardwaj2024@nst.rishihood.edu.in">Email</a></p></dialog>
+<script src="pip.js?v=14"></script><script src="scene.js?v=14"></script><script src="studio.js?v=14"></script>
+</body></html>
